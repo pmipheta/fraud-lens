@@ -1,0 +1,34 @@
+{
+  "branch": "model/sgd-logistic",
+  "slug": "sgd-logistic",
+  "model_key": "sgd_logistic_balanced",
+  "display_name": "SGD Logistic",
+  "role": "candidate",
+  "selected_by_validation": false,
+  "dataset": "ULB credit card fraud detection · chronological 70/15/15",
+  "validation": {
+    "pr_auc": 0.63401,
+    "roc_auc": 0.98323,
+    "fit_seconds": 1.9
+  },
+  "test": {
+    "pr_auc": 0.64606,
+    "roc_auc": 0.97467
+  },
+  "bootstrap_test_pr_auc": {
+    "estimate": 0.646062,
+    "ci_low": 0.517272,
+    "ci_high": 0.779994
+  },
+  "rolling": {
+    "mean_test_pr_auc": 0.427318,
+    "std_test_pr_auc": 0.17675,
+    "test_pr_auc_by_fold": [
+      0.56233,
+      0.5823,
+      0.21367,
+      0.35097
+    ]
+  },
+  "notes": "Long-lived model experiment branch. Shared pipeline code is unchanged; branch metadata isolates this candidate model."
+}

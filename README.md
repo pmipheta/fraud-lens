@@ -1,5 +1,8 @@
 # Fraud Detection ML
 
+Each candidate model has its own experiment branch. See [MODEL_BRANCHES.md](MODEL_BRANCHES.md).
+# Fraud Detection ML
+
 **Cost-aware, calibrated credit-card fraud scoring — trained on a real public dataset and served behind a versioned FastAPI API.**
 
 ![Fraud Lens product demo](reports/screenshots/fraud_lens.png)

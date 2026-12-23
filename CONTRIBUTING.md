@@ -27,7 +27,7 @@ git push -u origin feat/short-description
 gh pr create --base main --title "..." --body "..."
 ~~~
 
-Wait for the **test** CI check to pass, then squash-merge the PR and delete the branch.
+Wait for the **test** CI check to pass, then squash-merge the PR. Feature branches can be deleted manually if no longer needed.
 
 ## Rules enforced on main
 
@@ -37,7 +37,7 @@ Wait for the **test** CI check to pass, then squash-merge the PR and delete the 
 - Admin enforcement enabled
 - Squash merges only; linear history required
 - Force pushes and deletions blocked
-- Delete head branches automatically
+- Auto-delete on merge is disabled so long-lived branches are retained; delete temporary branches manually if desired
 
 ## Suggested branch prefixes
 
