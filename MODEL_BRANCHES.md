@@ -4,6 +4,8 @@ Each candidate model has its own long-lived branch in addition to the integratio
 
 All model branches share the same pipeline code and the same chronological split; each branch records that model’s own metrics, validation/test comparison, rolling stability and bootstrap confidence interval in `model_configs/<slug>.json` and `docs/model-branches/<slug>.md`.
 
+**Full held-out test results for all 11 models:** [ALL_MODEL_TEST_RESULTS.md](ALL_MODEL_TEST_RESULTS.md) · [CSV](reports/all_model_test_metrics.csv) · [JSON](reports/all_model_test_metrics.json).
+
 The champion on validation is **RandomForest**, but the model branches are isolated experiment tracks and do not auto-deploy. Render deploys `main` only.
 
 ## Final merge status
