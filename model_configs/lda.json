@@ -1,0 +1,34 @@
+{
+  "branch": "model/lda",
+  "slug": "lda",
+  "model_key": "lda",
+  "display_name": "LDA",
+  "role": "candidate",
+  "selected_by_validation": false,
+  "dataset": "ULB credit card fraud detection · chronological 70/15/15",
+  "validation": {
+    "pr_auc": 0.85615,
+    "roc_auc": 0.98638,
+    "fit_seconds": 0.27
+  },
+  "test": {
+    "pr_auc": 0.75089,
+    "roc_auc": 0.96877
+  },
+  "bootstrap_test_pr_auc": {
+    "estimate": 0.750891,
+    "ci_low": 0.639779,
+    "ci_high": 0.862262
+  },
+  "rolling": {
+    "mean_test_pr_auc": 0.77953,
+    "std_test_pr_auc": 0.086343,
+    "test_pr_auc_by_fold": [
+      0.85197,
+      0.70626,
+      0.85659,
+      0.7033
+    ]
+  },
+  "notes": "Long-lived model experiment branch. Shared pipeline code is unchanged; branch metadata isolates this candidate model."
+}
