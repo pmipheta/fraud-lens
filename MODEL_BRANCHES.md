@@ -6,6 +6,10 @@ All model branches share the same pipeline code and the same chronological split
 
 The champion on validation is **RandomForest**, but the model branches are isolated experiment tracks and do not auto-deploy. Render deploys `main` only.
 
+## Final merge status
+
+All 11 model branches are merged into `develop` with preserved merge commits, then released through `develop` → `main`. All model branches remain available and are not auto-deleted.
+
 | Rank | Model | Branch | Val PR-AUC | Test PR-AUC | Test ROC-AUC | Role |
 | ---: | --- | --- | ---: | ---: | ---: | --- |
 | 1 | RandomForest | [model/random-forest](https://github.com/pmipheta/fraud-lens/tree/model/random-forest) | 0.8744 | 0.7794 | 0.9523 | champion |
@@ -32,7 +36,7 @@ Changes are isolated on that branch. To compare with the shared pipeline, open a
 
 ## Notes
 
-- Model branches are independent branches based on `develop`; they are not merged together.
+- All model branches are based on `develop`, merged into the final tree with preserved merge commits, and kept for reference.
 - `model/random-forest` contains the selected champion configuration.
 - Test metrics are reported once at the frozen chronological test threshold; do not tune on test.
 - IEEE-CIS external validation is separate from these ULB model branches.
