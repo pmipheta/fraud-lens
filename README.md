@@ -60,6 +60,8 @@ RandomForest is selected strictly by validation PR-AUC. On test it also has the 
 
 Full leaderboard: [reports/MODEL_COMPARISON.md](reports/MODEL_COMPARISON.md) · [reports/model_comparison.csv](reports/model_comparison.csv)
 
+**All-model held-out test results (all 11 models):** [ALL_MODEL_TEST_RESULTS.md](reports/ALL_MODEL_TEST_RESULTS.md) · [CSV](reports/all_model_test_metrics.csv) · [JSON](reports/all_model_test_metrics.json)
+
 #### Model comparison graphs
 
 ![All 11 models PR-AUC comparison](reports/charts/model_comparison.png)
