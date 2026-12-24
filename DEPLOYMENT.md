@@ -1,5 +1,7 @@
 # Deployment & security
 
+Current live deployment: https://fraud-lens-api.onrender.com — Demo: https://fraud-lens-api.onrender.com/demo · Test Lab: https://fraud-lens-api.onrender.com/test-lab · API docs: https://fraud-lens-api.onrender.com/docs. The demo key is injected server-side; monitoring requires the admin key.
+
 ## Local Docker Compose
 
 1. Copy .env.example to .env and replace both keys with long random values.
